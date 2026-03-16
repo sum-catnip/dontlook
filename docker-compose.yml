@@ -1,0 +1,11 @@
+services:
+  recorder:
+    build: .
+    environment:
+      - STREAMERS=pekinwoof;shroud
+      - OUTPUT_DIR=/recordings
+      - DELAY=30
+    volumes:
+      - ./recordings:/recordings
+    restart: unless-stopped
+    stop_grace_period: 45s
