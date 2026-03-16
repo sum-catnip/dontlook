@@ -2,7 +2,7 @@ services:
   recorder:
     build: .
     environment:
-      - STREAMERS=pekinwoof;shroud
+      - STREAMERS=
       - OUTPUT_DIR=/recordings
       - DELAY=30
     volumes:
