@@ -106,7 +106,7 @@ def record(username: str, output_dir: str):
     cmd = [
         "streamlink",
         f"https://www.twitch.tv/{username}",
-        "best",
+        "720p,best",
         "--output",
         filepath,
     ]
